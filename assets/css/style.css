@@ -6016,3 +6016,6 @@ box-shadow: 0 0 1px 6px rgba(49, 61, 83, .1), 0 0 12px rgba(47, 59, 82, .18);
 }
 
 /* ==========================Illustration NEW=============================== */
+.logo img:hover {
+    box-shadow: 0 35px 23px rgba(0,0,0,.25);
+}
